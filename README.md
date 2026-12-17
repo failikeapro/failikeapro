@@ -1,7 +1,5 @@
-- 👋 Hi, I’m @failikeapro
-- 👀 I’m interested in game dev and art
-- 🌱 I’m currently learning level design and lighting optimization
-- 💞️ I’m looking to collaborate on nothing atm, sorry
+- 👋 Hi, I’m Dev
+- 👀 I’m interested in game programming and game art
 - 📫 How to reach me @ failikeapro.bay@gmail.com or Discord @ Failikeapro#5424
 
 <!---
